@@ -2,8 +2,9 @@
   "name": "copilot-usage-bar",
   "displayName": "Copilot Usage Bar",
   "description": "Shows your GitHub Copilot premium request usage as a progress bar in the status bar.",
-  "version": "1.0.0",
-  "publisher": "rafalpotempa",
+  "version": "1.0.1",
+  "publisher": "rafal-potempa",
+  "icon": "media/icon.png",
   "license": "MIT",
   "repository": {
     "type": "git",
