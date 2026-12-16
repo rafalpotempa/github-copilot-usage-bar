@@ -1,0 +1,8 @@
+.*
+!.gitignore
+!.vscodeignore
+!.vscode
+!.github
+node_modules
+out
+*.vsix

@@ -1,0 +1,13 @@
+.github/**
+.gitignore
+.source/**
+.vscode/**
+node_modules/**
+scripts/**
+src/**
+out/test/**
+**/*.map
+**/*.vsix
+tsconfig.json
+package-lock.json
+Makefile

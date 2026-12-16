@@ -1,0 +1,220 @@
+{
+  "name": "copilot-usage-bar",
+  "displayName": "Copilot Usage Bar",
+  "description": "Shows your GitHub Copilot premium request usage as a progress bar in the status bar.",
+  "version": "1.0.0",
+  "publisher": "rafalpotempa",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rafalpotempa/copilot-usage-bar.git"
+  },
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "copilotUsageBar.refresh",
+        "title": "Copilot Usage Bar: Refresh"
+      }
+    ],
+    "configuration": {
+      "title": "Copilot Usage Bar",
+      "properties": {
+        "copilotUsageBar.refreshIntervalMinutes": {
+          "type": "number",
+          "default": 5,
+          "minimum": 1,
+          "description": "How often to refresh the usage data."
+        },
+        "copilotUsageBar.priority": {
+          "type": "number",
+          "default": 101,
+          "description": "Status bar priority (right side). Higher values place the bar further left; adjust it to sit next to the Copilot icon."
+        },
+        "copilotUsageBar.warningPercent": {
+          "type": "number",
+          "default": 75,
+          "description": "Usage percentage at which the bar turns to a warning color."
+        },
+        "copilotUsageBar.errorPercent": {
+          "type": "number",
+          "default": 90,
+          "description": "Usage percentage at which the bar turns to an error color."
+        }
+      }
+    },
+    "icons": {
+      "copilot-usage-bar-0": {
+        "description": "Copilot usage progress bar at 0%",
+        "default": {
+          "fontPath": "media/progress-bar.ttf",
+          "fontCharacter": "\\E000"
+        }
+      },
+      "copilot-usage-bar-5": {
+        "description": "Copilot usage progress bar at 5%",
+        "default": {
+          "fontPath": "media/progress-bar.ttf",
+          "fontCharacter": "\\E001"
+        }
+      },
+      "copilot-usage-bar-10": {
+        "description": "Copilot usage progress bar at 10%",
+        "default": {
+          "fontPath": "media/progress-bar.ttf",
+          "fontCharacter": "\\E002"
+        }
+      },
+      "copilot-usage-bar-15": {
+        "description": "Copilot usage progress bar at 15%",
+        "default": {
+          "fontPath": "media/progress-bar.ttf",
+          "fontCharacter": "\\E003"
+        }
+      },
+      "copilot-usage-bar-20": {
+        "description": "Copilot usage progress bar at 20%",
+        "default": {
+          "fontPath": "media/progress-bar.ttf",
+          "fontCharacter": "\\E004"
+        }
+      },
+      "copilot-usage-bar-25": {
+        "description": "Copilot usage progress bar at 25%",
+        "default": {
+          "fontPath": "media/progress-bar.ttf",
+          "fontCharacter": "\\E005"
+        }
+      },
+      "copilot-usage-bar-30": {
+        "description": "Copilot usage progress bar at 30%",
+        "default": {
+          "fontPath": "media/progress-bar.ttf",
+          "fontCharacter": "\\E006"
+        }
+      },
+      "copilot-usage-bar-35": {
+        "description": "Copilot usage progress bar at 35%",
+        "default": {
+          "fontPath": "media/progress-bar.ttf",
+          "fontCharacter": "\\E007"
+        }
+      },
+      "copilot-usage-bar-40": {
+        "description": "Copilot usage progress bar at 40%",
+        "default": {
+          "fontPath": "media/progress-bar.ttf",
+          "fontCharacter": "\\E008"
+        }
+      },
+      "copilot-usage-bar-45": {
+        "description": "Copilot usage progress bar at 45%",
+        "default": {
+          "fontPath": "media/progress-bar.ttf",
+          "fontCharacter": "\\E009"
+        }
+      },
+      "copilot-usage-bar-50": {
+        "description": "Copilot usage progress bar at 50%",
+        "default": {
+          "fontPath": "media/progress-bar.ttf",
+          "fontCharacter": "\\E00A"
+        }
+      },
+      "copilot-usage-bar-55": {
+        "description": "Copilot usage progress bar at 55%",
+        "default": {
+          "fontPath": "media/progress-bar.ttf",
+          "fontCharacter": "\\E00B"
+        }
+      },
+      "copilot-usage-bar-60": {
+        "description": "Copilot usage progress bar at 60%",
+        "default": {
+          "fontPath": "media/progress-bar.ttf",
+          "fontCharacter": "\\E00C"
+        }
+      },
+      "copilot-usage-bar-65": {
+        "description": "Copilot usage progress bar at 65%",
+        "default": {
+          "fontPath": "media/progress-bar.ttf",
+          "fontCharacter": "\\E00D"
+        }
+      },
+      "copilot-usage-bar-70": {
+        "description": "Copilot usage progress bar at 70%",
+        "default": {
+          "fontPath": "media/progress-bar.ttf",
+          "fontCharacter": "\\E00E"
+        }
+      },
+      "copilot-usage-bar-75": {
+        "description": "Copilot usage progress bar at 75%",
+        "default": {
+          "fontPath": "media/progress-bar.ttf",
+          "fontCharacter": "\\E00F"
+        }
+      },
+      "copilot-usage-bar-80": {
+        "description": "Copilot usage progress bar at 80%",
+        "default": {
+          "fontPath": "media/progress-bar.ttf",
+          "fontCharacter": "\\E010"
+        }
+      },
+      "copilot-usage-bar-85": {
+        "description": "Copilot usage progress bar at 85%",
+        "default": {
+          "fontPath": "media/progress-bar.ttf",
+          "fontCharacter": "\\E011"
+        }
+      },
+      "copilot-usage-bar-90": {
+        "description": "Copilot usage progress bar at 90%",
+        "default": {
+          "fontPath": "media/progress-bar.ttf",
+          "fontCharacter": "\\E012"
+        }
+      },
+      "copilot-usage-bar-95": {
+        "description": "Copilot usage progress bar at 95%",
+        "default": {
+          "fontPath": "media/progress-bar.ttf",
+          "fontCharacter": "\\E013"
+        }
+      },
+      "copilot-usage-bar-100": {
+        "description": "Copilot usage progress bar at 100%",
+        "default": {
+          "fontPath": "media/progress-bar.ttf",
+          "fontCharacter": "\\E014"
+        }
+      }
+    }
+  },
+  "scripts": {
+    "compile": "tsc -p .",
+    "watch": "tsc -watch -p .",
+    "build:font": "node scripts/build-progress-bar-font.js",
+    "test": "npm run compile && node --test out/test/*.test.js",
+    "package": "vsce package",
+    "vscode:prepublish": "npm run compile"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/vscode": "^1.90.0",
+    "@vscode/vsce": "^4.1.1",
+    "svg2ttf": "^6.1.0",
+    "typescript": "^5.4.0"
+  }
+}
