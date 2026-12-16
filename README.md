@@ -1,8 +1,11 @@
+![logo](media/icon.png)
+
 # GitHub Copilot Usage Bar
 
-![showcase](media/showcase.png)
 
 Shows your GitHub Copilot premium request usage as a pill-shaped progress bar with a percentage in the VS Code status bar. Click it to refresh; hover for details (plan, used/total, reset date).
+
+![showcase](media/showcase.png)
 
 The bar is drawn with a custom icon font ([media/progress-bar.ttf](media/progress-bar.ttf)) containing one glyph per 5% step, so it follows the status bar's text color in any theme.
 
