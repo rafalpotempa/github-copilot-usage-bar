@@ -11,7 +11,7 @@ test:
 bump:
 	node scripts/bump-version-if-published.js $(BUMP)
 
-# Packages the extension into copilot-usage-bar-<version>.vsix.
+# Packages the extension into github-copilot-usage-bar-<version>.vsix.
 build: test
 	npm run package
 

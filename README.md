@@ -1,4 +1,4 @@
-# Copilot Usage Bar
+# GitHub Copilot Usage Bar
 
 ![showcase](media/showcase.png)
 

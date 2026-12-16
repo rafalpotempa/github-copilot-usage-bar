@@ -1,14 +1,14 @@
 {
-  "name": "copilot-usage-bar",
-  "displayName": "Copilot Usage Bar",
+  "name": "github-copilot-usage-bar",
+  "displayName": "GitHub Copilot Usage Bar",
   "description": "Shows your GitHub Copilot premium request usage as a progress bar in the status bar.",
-  "version": "1.0.1",
+  "version": "1.0.0",
   "publisher": "rafal-potempa",
   "icon": "media/icon.png",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/rafalpotempa/copilot-usage-bar.git"
+    "url": "https://github.com/rafalpotempa/github-copilot-usage-bar.git"
   },
   "engines": {
     "vscode": "^1.90.0"
