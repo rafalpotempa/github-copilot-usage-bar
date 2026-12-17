@@ -38,18 +38,18 @@
         },
         "githubCopilotUsageBar.priority": {
           "type": "number",
-          "default": 101,
-          "description": "Status bar priority (right side). Higher values place the bar further left; adjust it to sit next to the Copilot icon."
+          "default": 100.1,
+          "description": "Status bar priority (right side). Higher values place the bar further left. The default matches the Copilot status icon so the bar sits right next to it."
         },
         "githubCopilotUsageBar.warningPercent": {
           "type": "number",
           "default": 75,
           "description": "Usage percentage at which the bar turns to a warning color."
         },
-        "githubCopilotUsageBar.errorPercent": {
+        "githubCopilotUsageBar.criticalPercent": {
           "type": "number",
           "default": 90,
-          "description": "Usage percentage at which the bar turns to an error color."
+          "description": "Usage percentage at which the bar turns to a critical color."
         }
       }
     },

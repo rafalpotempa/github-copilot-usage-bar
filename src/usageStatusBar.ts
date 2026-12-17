@@ -43,7 +43,8 @@ export class UsageStatusBar implements vscode.Disposable {
     }
 
     private createItem(): vscode.StatusBarItem {
-        const priority = this.config().get<number>('priority', 101);
+        // Copilot's own entry is anchored right of Language Mode (priority 100.1); sharing that priority places this item right after Copilot.
+        const priority = this.config().get<number>('priority', 100.1);
         const item = vscode.window.createStatusBarItem('githubCopilotUsageBar', vscode.StatusBarAlignment.Right, priority);
         item.name = 'Copilot Usage';
         item.command = REFRESH_COMMAND;
@@ -88,7 +89,7 @@ export class UsageStatusBar implements vscode.Disposable {
         const percent = Math.round(quota.usedPercent);
         this.item.text = `$(${progressBarIconId(quota.usedPercent)}) ${percent}%`;
         this.item.backgroundColor = undefined;
-        if (percent >= config.get<number>('errorPercent', 90)) {
+        if (percent >= config.get<number>('criticalPercent', 90)) {
             this.item.backgroundColor = new vscode.ThemeColor('statusBarItem.errorBackground');
         } else if (percent >= config.get<number>('warningPercent', 75)) {
             this.item.backgroundColor = new vscode.ThemeColor('statusBarItem.warningBackground');
