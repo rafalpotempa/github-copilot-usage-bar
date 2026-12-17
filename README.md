@@ -15,10 +15,10 @@ It signs in with your existing GitHub account in VS Code and reads usage from Gi
 
 | Setting | Default | Description |
 | --- | --- | --- |
-| `copilotUsageBar.refreshIntervalMinutes` | `5` | Refresh interval |
-| `copilotUsageBar.priority` | `101` | Status bar priority; tune it to sit next to the Copilot icon |
-| `copilotUsageBar.warningPercent` | `75` | Warning color threshold |
-| `copilotUsageBar.errorPercent` | `90` | Error color threshold |
+| `githubCopilotUsageBar.refreshIntervalMinutes` | `5` | Refresh interval |
+| `githubCopilotUsageBar.priority` | `101` | Status bar priority; tune it to sit next to the Copilot icon |
+| `githubCopilotUsageBar.warningPercent` | `75` | Warning color threshold |
+| `githubCopilotUsageBar.errorPercent` | `90` | Error color threshold |
 
 ## Development
 

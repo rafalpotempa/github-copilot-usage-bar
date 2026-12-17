@@ -3,7 +3,7 @@ import { fetchCopilotQuota, getGitHubSession } from './copilotQuota';
 import { CopilotQuota } from './copilotUserResponse';
 import { progressBarIconId } from './progressBarIcon';
 
-const REFRESH_COMMAND = 'copilotUsageBar.refresh';
+const REFRESH_COMMAND = 'githubCopilotUsageBar.refresh';
 
 export class UsageStatusBar implements vscode.Disposable {
     private item: vscode.StatusBarItem;
@@ -21,10 +21,10 @@ export class UsageStatusBar implements vscode.Disposable {
                 }
             }),
             vscode.workspace.onDidChangeConfiguration((e) => {
-                if (!e.affectsConfiguration('copilotUsageBar')) {
+                if (!e.affectsConfiguration('githubCopilotUsageBar')) {
                     return;
                 }
-                if (e.affectsConfiguration('copilotUsageBar.priority')) {
+                if (e.affectsConfiguration('githubCopilotUsageBar.priority')) {
                     this.item.dispose();
                     this.item = this.createItem();
                 }
@@ -44,7 +44,7 @@ export class UsageStatusBar implements vscode.Disposable {
 
     private createItem(): vscode.StatusBarItem {
         const priority = this.config().get<number>('priority', 101);
-        const item = vscode.window.createStatusBarItem('copilotUsageBar', vscode.StatusBarAlignment.Right, priority);
+        const item = vscode.window.createStatusBarItem('githubCopilotUsageBar', vscode.StatusBarAlignment.Right, priority);
         item.name = 'Copilot Usage';
         item.command = REFRESH_COMMAND;
         item.text = '$(sync~spin)';
@@ -105,6 +105,6 @@ export class UsageStatusBar implements vscode.Disposable {
     }
 
     private config(): vscode.WorkspaceConfiguration {
-        return vscode.workspace.getConfiguration('copilotUsageBar');
+        return vscode.workspace.getConfiguration('githubCopilotUsageBar');
     }
 }

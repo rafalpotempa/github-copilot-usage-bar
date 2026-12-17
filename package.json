@@ -2,7 +2,7 @@
   "name": "github-copilot-usage-bar",
   "displayName": "GitHub Copilot Usage Bar",
   "description": "Shows your GitHub Copilot premium request usage as a progress bar in the status bar.",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "publisher": "rafal-potempa",
   "icon": "media/icon.png",
   "license": "MIT",
@@ -23,30 +23,30 @@
   "contributes": {
     "commands": [
       {
-        "command": "copilotUsageBar.refresh",
+        "command": "githubCopilotUsageBar.refresh",
         "title": "Copilot Usage Bar: Refresh"
       }
     ],
     "configuration": {
       "title": "Copilot Usage Bar",
       "properties": {
-        "copilotUsageBar.refreshIntervalMinutes": {
+        "githubCopilotUsageBar.refreshIntervalMinutes": {
           "type": "number",
           "default": 5,
           "minimum": 1,
           "description": "How often to refresh the usage data."
         },
-        "copilotUsageBar.priority": {
+        "githubCopilotUsageBar.priority": {
           "type": "number",
           "default": 101,
           "description": "Status bar priority (right side). Higher values place the bar further left; adjust it to sit next to the Copilot icon."
         },
-        "copilotUsageBar.warningPercent": {
+        "githubCopilotUsageBar.warningPercent": {
           "type": "number",
           "default": 75,
           "description": "Usage percentage at which the bar turns to a warning color."
         },
-        "copilotUsageBar.errorPercent": {
+        "githubCopilotUsageBar.errorPercent": {
           "type": "number",
           "default": 90,
           "description": "Usage percentage at which the bar turns to an error color."
